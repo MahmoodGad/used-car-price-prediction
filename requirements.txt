@@ -1,0 +1,18 @@
+# Tested with Python 3.12 and the versions noted below.
+# Imports used by the notebooks: pandas, numpy, matplotlib, seaborn, sklearn, IPython.
+
+# Data handling (tested: pandas 3.0.6, numpy 2.5.4)
+pandas>=3.0,<4.0
+numpy>=2.0,<3.0
+
+# Visualization (tested: matplotlib 3.11.2, seaborn 0.13.2)
+matplotlib>=3.10,<4.0
+seaborn>=0.13,<0.14
+
+# Machine learning (tested: scikit-learn 1.9.1)
+scikit-learn>=1.9,<2.0
+
+# Notebook environment (tested: ipython 9.19.1, ipykernel 7.4.0)
+ipython>=9.0,<10.0
+ipykernel>=7.0,<8.0
+jupyter>=1.0
